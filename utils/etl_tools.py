@@ -94,6 +94,7 @@ class ETLTools:
 
 if __name__ == "__main__":
     obj = ETLTools()
-    path = "C:\\Data_Agent\\data\\extract\\extracted_data.csv"
+    # print(obj.extract_load("https://pokeapi.co/api/v2/pokemon/", "data/extract", "json"))
+    path = "C:\\Users\\Lenovo\\Desktop\\FDE\\Data Agents\\data\\extract\\extracted_data.csv"
     print(obj.transform_load_context(path))
           
